@@ -1,0 +1,11 @@
+# --- Security: ห้ามอัปโหลดรหัสผ่าน ---
+.env
+
+# --- System: ห้ามอัปโหลด Driver และ Log ---
+msedgedriver.exe
+*.log
+__pycache__/
+
+# --- User Data: ห้ามอัปโหลด Profile Chrome/Edge ---
+User Data/
+Edge_Profile/

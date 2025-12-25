@@ -1,0 +1,20 @@
+{
+    "check_interval": 60,
+    "websites": [
+        {
+            "name": "Memo Online",
+            "url": "https://portal.thaicom.net/MemoOnline/Memo",
+            "keywords": ["Memo","Memo Monitoring", "Logout"]
+        },
+        {
+            "name": "Leave Online",
+            "url": "https://portal.thaicom.net/leave/mainpage.aspx?",
+            "keywords": ["Leave", "Vacation", "Leave Quota", "Logout", "Sign out"]
+        },
+        {
+            "name": "CMS System",
+            "url": "https://portal.thaicom.net/cms/MainPage.aspx",
+            "keywords": ["CMS", "Contract Management", "Logout"]
+        }
+    ]
+}
